@@ -1,1 +1,3 @@
-![genesis-PERT](https://github.com/user-attachments/assets/3f3b110b-e52c-4688-8437-40315acf920d)
+# PERT-диаграмма проекта **genesis**
+
+![genesis-PERT](https://github.com/user-attachments/assets/cd39efa0-ea74-4aa6-b59a-591708d90cad)
