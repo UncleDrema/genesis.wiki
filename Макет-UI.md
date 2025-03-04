@@ -1,0 +1,1 @@
+Макет UI представлен в [Figma](https://www.figma.com/proto/yeht0oCpZAoVn6Kps59MU3/genesis?node-id=0-1&t=KMSupW41wYMmzHIA-1)
